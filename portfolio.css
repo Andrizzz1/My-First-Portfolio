@@ -1,0 +1,288 @@
+@import url('https://fonts.googleapis.com/css2?family=Cardo&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Merriweather+Sans&display=swap');
+
+
+*{
+    background: #393E46;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-weight: 300;
+}
+
+.profile h1{
+    font-family: 'Cardo', serif;
+    font-size: 57.4px;
+    letter-spacing: 10px;
+    width: 600px;
+    margin-left: 13.9rem;
+    color: #948979;
+}
+
+.profile h2{
+    margin-left: 13.9rem;
+    font-family: 'Merriweather Sans', sans-serif;
+    color: #DFD0B8;
+    font-size: 20px;
+}
+
+.profile img{
+    margin-left: 10rem;
+    width: 450px;
+}
+
+.profile{
+    width: 50%;
+    position: sticky;
+    top: 0;
+    align-self: flex-start;
+
+    overflow: hidden;
+}
+
+.container{
+    display: flex;
+    width: 100%;
+}
+
+.contents{
+    width: 50%;
+}
+
+.contents h2{
+    text-align: center;
+    font-family: 'Merriweather Sans', sans-serif; 
+    color: #948979;
+    margin-top: 5rem;
+    font-size: 30px;
+}
+
+.contents p{
+    width: 400px;
+    color: #DFD0B8;
+    margin-top: 10px;
+    font-size: 20px;
+    text-align: left;
+    margin-left: 12rem;
+}
+
+.skills-icons{
+    margin-left: 12rem;
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(40px, 1fr));
+    gap: 65px;
+    
+    
+}
+
+.Projec-1{
+    display: flex;
+    margin-top: 20px;
+   
+}
+
+.Projec-1 img{
+    width: 300px;
+    height: 200px;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.Projec-1 p{
+    margin-left:20px;
+    width: 350px;
+    text-align: left;
+    margin-top: 40px;
+}
+
+.project-2{
+    display: flex;
+    gap: 20px;
+ 
+}
+
+
+.project-2 p{
+    margin-left:0;
+    margin-top: 90px;
+    width: 300px;
+    text-align: right;
+}
+
+.project-2 img{
+    width: 350px;
+    height: 200px;
+    border-radius: 5px;
+    margin-top: 10px;
+    margin-top: 80px;
+}
+
+.Contact-info p{
+    margin-top: 20px;
+    line-height: 1.5;
+    text-align: center;
+
+}
+
+.social-media{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+    font-size: 20px;
+    color: #DFD0B8;
+    cursor: pointer;
+}
+
+.fa-instagram:hover{
+    scale: 1.2;
+}
+
+.fa-github:hover{
+    scale: 1.2;
+}
+.fa-tiktok:hover{
+    scale: 1.2;
+}
+
+@media(max-width: 480px){
+ .container{
+    flex-direction: column;
+    width: 100%;
+ }
+
+ .profile{
+    position: relative;
+    width: 100%;
+  
+ }
+
+ .profile img{
+    width: 100%;
+    margin-left: 0;
+ }
+
+ .profile h1{
+    font-size: 30px;
+    margin-left: 2rem;
+ }
+
+ .profile h2{
+    font-size: 15px;
+    margin-left: 2rem;
+}
+
+.contents{
+    text-align: center;
+    width: 100%;
+}
+
+.contents p{
+    width: 90%;
+    margin-left: 5%;
+    text-align: center;
+}
+
+.skills-icons{
+    margin-left: 0.9px;
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(40px, 1fr));
+    gap: 60px;
+    margin: 10px;
+}
+
+.Projec-1{
+    flex-direction: column;
+    margin-bottom: 40px;
+}
+
+.Projec-1 img{
+    width: 100%;
+    height: 200px;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.project-2{
+    flex-direction: column-reverse;
+}
+.project-2 img{
+    width: 100%;
+    height: 200px;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+.project-2 p{
+    margin-top: 0px;
+
+}
+
+}
+
+@media(max-width: 941px){
+    .profile h1{
+        font-size: 40px;
+        margin-left: 2rem;
+    }
+
+    .contents p{
+        font-size: 16px;
+    }
+
+    .profile h2{
+        font-size: 15px;
+        margin-left: 2rem;
+    }
+
+    .profile img{
+        width: 100%;
+        margin-left: 0;
+    }
+
+    .contents p{
+        width: 90%;
+        margin-left: 5%;
+        text-align: center;
+    }
+
+    .skills-icons{
+        margin-left: 0.9px;
+        margin-top: 20px;
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(40px, 1fr));
+        gap: 60px;
+        margin: 10px;
+    }
+
+
+    .Projec-1{        
+        flex-direction: column;
+        margin-bottom: 40px;
+        
+    }
+
+    .Projec-1 p{
+        text-align: left;
+        margin-top: 10px;
+    }
+
+    .Projec-1 img{
+        margin-left: 30px;
+        width: 350px;
+    }
+
+    .project-2{
+        flex-direction: column-reverse;
+    }
+
+    .project-2 img{
+        margin-left: 30px;
+    }
+    .project-2 p{
+        margin-top: 0px;
+        text-align: left;
+    }
+
+}
